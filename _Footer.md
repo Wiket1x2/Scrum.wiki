@@ -1,0 +1,1 @@
+W tym tygodniu nie został napisany żaden kod (odbywało się wdrożenie metodyki SCRUM)
