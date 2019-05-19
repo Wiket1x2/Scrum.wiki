@@ -1,1 +1,1 @@
-Welcome to the Scrum wiki!
+W tym dokumencie wiki będzie udostępniana dokumentacja kodu utworzonego w trakcie kolejnych Sprintów.
