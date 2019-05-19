@@ -1,1 +1,0 @@
-W tym Sprincie nie był tworzony żaden kod.
