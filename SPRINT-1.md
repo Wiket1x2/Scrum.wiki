@@ -1,0 +1,1 @@
+Dokumentacja kodu utworzonego podczas pierwszego Sprintu.
