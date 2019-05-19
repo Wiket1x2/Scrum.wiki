@@ -1,0 +1,1 @@
+Dokumentacja kodu ze Sprintu numer 2.
