@@ -1,1 +1,0 @@
-Dokumentacja do Sprintu numer 3.
