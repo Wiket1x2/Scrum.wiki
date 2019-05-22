@@ -1,1 +1,0 @@
-Dokumentacja kodu powstałego w Sprincie numer 5.
