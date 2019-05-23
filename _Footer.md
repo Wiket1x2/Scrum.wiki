@@ -1,4 +1,4 @@
 ***
 
-Created by > M.Bahyrycz
+Created by M.Bahyrycz
 na potrzeby projektu z **INPG**
