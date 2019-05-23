@@ -1,16 +1,16 @@
 Tworzenie obiektów w grze zgodnie z architekturą ECS przebiega w następujący sposób:
 
-1. Na początku musimy utworzyć nasz obiekt i "dodać" do niego Entity. Dokonujemy tego za pomocą funkcji addEntity z klasy Manager
+## 1. Na początku musimy utworzyć nasz obiekt i "dodać" do niego Entity. Dokonujemy tego za pomocą funkcji addEntity z klasy Manager
 
-## przykładowy kod
+++++ przykładowy kod ++++
 
 Manager manager;   // tworzymy naszego managera (wspólny dla wszystkich obiektów)
 
 auto& player(manager.addEntity());   // rezerwujemy w pamięci RAM miejsce na obiekt player i dodajemy mu klasę Entity
 
-2. Gdy mamy już utworzony w pamięci komputera obiekt możemy dodać do niego funkcjonalności jakie chcemy żeby miał. Robimy to za pomocą funkcji addComponent zutworzonego wcześniej obiektu
+## 2. Gdy mamy już utworzony w pamięci komputera obiekt możemy dodać do niego funkcjonalności jakie chcemy żeby miał. Robimy to za pomocą funkcji addComponent zutworzonego wcześniej obiektu
 
-## przykładowy kod
+++++ przykładowy kod ++++
 
 player.addComponent<TransformComponent>(3);
 // dodajemy komponent umożliwiający wyświetlanie oraz manipulacje obiektem
