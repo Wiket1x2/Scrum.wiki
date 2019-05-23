@@ -7,7 +7,7 @@
 `Manager manager;`
 // tworzymy naszego managera (wspólny dla wszystkich obiektów)
 
-`auto& player(manager.addEntity());  ` 
+`auto& player(manager.addEntity());` 
 // rezerwujemy w pamięci RAM miejsce na obiekt player i dodajemy mu klasę Entity
 
 ## 2. Gdy mamy już utworzony w pamięci komputera obiekt możemy dodać do niego funkcjonalności jakie chcemy żeby miał. Robimy to za pomocą funkcji addComponent zutworzonego wcześniej obiektu
